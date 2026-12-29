@@ -86,7 +86,7 @@ sourabh@dev:~$ ./connect.sh
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-39FF88?style=for-the-badge&logo=linkedin&logoColor=black)](https://www.linkedin.com/in/sourabh-kumar-88327623a/)
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-39FF88?style=for-the-badge&logo=vercel&logoColor=black)](https://devsourabh.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GITHUB-39FF88?style=for-the-badge&logo=github&logoColor=black)](https://github.com/YOUR_GITHUB_USERNAME)
+<!-- [![GitHub](https://img.shields.io/badge/GITHUB-39FF88?style=for-the-badge&logo=github&logoColor=black)](https://github.com/YOUR_GITHUB_USERNAME) -->
 
 ---
 
